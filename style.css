@@ -142,3 +142,8 @@ ul.big li::before{content:"";position:absolute;left:0;top:21px;width:11px;height
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin-top:20px;font-size:20px;color:var(--muted)}
 .fields i{font-style:normal;color:var(--ink)}
 .fields .ph{color:var(--ph)}
+
+.abs{display:grid;gap:12px}
+.abs div{display:grid;grid-template-columns:210px 1fr;gap:20px;background:var(--panel);border-radius:12px;padding:14px 22px;align-items:center}
+.abs dt{color:var(--accent);font-weight:700;font-size:21px;letter-spacing:.04em;text-transform:uppercase}
+.abs dd{font-size:21px;line-height:1.35}
