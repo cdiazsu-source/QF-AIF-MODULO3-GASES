@@ -280,3 +280,6 @@ ul.big li::before{background:var(--accent)}
 .lg{display:inline-block;width:14px;height:14px;border-radius:50%;margin-right:8px;vertical-align:-1px}
 .lg.bz{background:var(--brand)}.lg.tol{background:var(--teal)}.lg.our{background:#fff;border:3px solid var(--muted);border-radius:2px;transform:rotate(45deg)}
 .tbl.split th,.tbl.split td{padding:11px 10px;font-size:19px}
+.photo{grid-template-columns:1.35fr 1fr;align-items:center}
+.photo .chromato{padding:6px;margin:0}
+.photo img{max-height:440px;width:100%;object-fit:contain;border-radius:8px}
