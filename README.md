@@ -19,9 +19,9 @@ Abrir `index.html` en el navegador.
 
 Cada diapositiva tiene enlace directo (`index.html#12`). Para exportar a PDF: imprimir desde el navegador (Ctrl+P), activando "Gráficos de fondo".
 
-## Completar la presentación
+## Anexos
 
-Los campos en amarillo marcados `[COMPLETAR]` corresponden a lo que falta de la práctica (tiempos de retención, áreas, ecuación de la curva, resultado, % de error, equipo, docente y fecha). Los cálculos de soluciones y el diseño de la curva provienen del formato de la práctica (Ensayo III). Los cromatogramas reales están en `img/` (recortados de los reportes del equipo, 26/11/2026).
+La carpeta `anexos/` reúne los reportes originales del equipo (`G1_Jeremy_*.pdf`, corridas 15 a 21 del 26/11/2026), los PDF del grupo 2 usados para el split (`G2_Johan_M3_SP*.pdf`), el formato de la práctica (`formato_practica.jpg`), `datos_originales.csv` y `hoja_de_calculo.xlsx` (con fórmulas). En la presentación, los anexos A a C resumen estos datos y los cálculos con sus factores de conversión.
 
 ## Publicación
 

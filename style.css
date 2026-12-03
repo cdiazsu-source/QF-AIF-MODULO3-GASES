@@ -283,3 +283,12 @@ ul.big li::before{background:var(--accent)}
 .photo{grid-template-columns:1.35fr 1fr;align-items:center}
 .photo .chromato{padding:6px;margin:0}
 .photo img{max-height:440px;width:100%;object-fit:contain;border-radius:8px}
+
+/* Anexos */
+.tbl.small{font-size:17px}
+.tbl.small th,.tbl.small td{padding:10px 12px}
+.tbl a,.note a{color:var(--brand);font-weight:700}
+.annex-img{grid-template-columns:1fr 1fr;align-items:start}
+.annex-img figure{margin:0;padding:6px;text-align:center}
+.annex-img img{height:470px;width:100%;object-fit:contain}
+.annex-img figcaption{font-size:16px;color:var(--muted);margin-top:6px}

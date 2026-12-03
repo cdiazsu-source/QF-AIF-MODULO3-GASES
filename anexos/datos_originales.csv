@@ -1,0 +1,8 @@
+﻿Archivo;Corrida;Vial;Hora;Muestra;tR benceno (min);Area benceno (uV*s);tR tolueno (min);Area tolueno (uV*s);Ra = benceno/tolueno
+G1_Jeremy_1.pdf;15;11;12:56 p. m.;Nivel 1;2,326;8808;3,598;377654;0,02332
+G1_Jeremy_2.pdf;16;12;01:02 p. m.;Nivel 2;2,325;53011;3,596;386589;0,13712
+G1_Jeremy_3_01.pdf;17;13;01:08 p. m.;Nivel 3 (inyección 1);2,323;119203;3,591;400854;0,29737
+G1_Jeremy_4.pdf;18;14;01:14 p. m.;Nivel 4;2,323;186687;3,59;328521;0,56827
+G1_Jeremy_MP.pdf;19;15;01:20 p. m.;Muestra M21;2,323;21491;3,589;329004;0,06532
+G1_Jeremy_3_02.pdf;20;13;01:26 p. m.;Nivel 3 (inyección 2);2,324;118071;3,594;399321;0,29568
+G1_Jeremy_3_03.pdf;21;13;01:32 p. m.;Nivel 3 (inyección 3);2,324;117683;3,593;397127;0,29634
