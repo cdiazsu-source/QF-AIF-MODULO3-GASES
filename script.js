@@ -98,7 +98,7 @@
          '<text class="tick" transform="translate(20 ' + (H / 2) + ') rotate(-90)" text-anchor="middle">Ra = área EE / área EI</text>' +
          '<line class="line" x1="' + X(0) + '" y1="' + Y(b) + '" x2="' + X(1050) + '" y2="' + Y(m * 1050 + b) + '"/>';
     pts.forEach(p => { o += '<circle class="pt" cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="7"/>'; });
-    o += '<line stroke="#ff5d73" stroke-dasharray="5 4" x1="' + L + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + Y(sm[1]) + '"/><line stroke="#ff5d73" stroke-dasharray="5 4" x1="' + X(sm[0]) + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + (H - B) + '"/>' +
+    o += '<line stroke="#b5473a" stroke-dasharray="5 4" x1="' + L + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + Y(sm[1]) + '"/><line stroke="#b5473a" stroke-dasharray="5 4" x1="' + X(sm[0]) + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + (H - B) + '"/>' +
          '<circle class="sm" cx="' + X(sm[0]) + '" cy="' + Y(sm[1]) + '" r="8"/><text class="lbl" x="' + (X(sm[0]) + 14) + '" y="' + (Y(sm[1]) - 10) + '">M21 ≈ 188 ppm</text>';
     svg.innerHTML = o;
   })();

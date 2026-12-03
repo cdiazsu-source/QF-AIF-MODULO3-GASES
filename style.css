@@ -1,7 +1,8 @@
 :root{
-  --bg:#0b1f2e; --bg2:#12303f; --panel:#173a4b; --ink:#eef5f7; --muted:#9db8c2;
-  --accent:#f2a900; --teal:#2bb7a8; --ph:#ffd166;
-  --font: "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --bg:#f6f6f6; --bg2:#eef2e2; --panel:#ffffff; --ink:#2b3a2e; --muted:#66705f;
+  --accent:#d9a21b; --teal:#0b7a8a; --ph:#8a5a00;
+  --brand:#677d29; --deep:#4c5c1e; --title:#003241; --line:#d8dccd; --soft:#eef2e2; --rose:#b5473a;
+  --font: "Ancizar Sans", Inter, "Segoe UI", system-ui, -apple-system, "Helvetica Neue", Arial, sans-serif;
 }
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{height:100%;background:#061520;color:var(--ink);font-family:var(--font);overflow:hidden}
@@ -168,3 +169,78 @@ ul.big li::before{content:"";position:absolute;left:0;top:21px;width:11px;height
 .grid4 img{height:200px;object-fit:contain}
 .grid4 figure{padding:3px}
 .grid4 figcaption{font-size:15px}
+
+
+/* ===== Línea gráfica FarmaTADH (verde oliva · petróleo · dorado) ===== */
+html,body{background:#dde2cf}
+.stage{box-shadow:0 20px 70px #2b3a2e55}
+header{border-bottom:2px solid var(--line)}
+header .num{color:var(--brand)}
+h2{color:var(--title)}
+h3{color:var(--brand)}
+b{color:var(--title)}
+.ph{color:var(--ph);background:#d9a21b26}
+.callout{background:var(--soft);border-left-color:var(--accent)}
+.card{border:1px solid var(--line);box-shadow:0 2px 10px #28381410}
+.card.accent{border-left-color:var(--accent)}
+.chips span{background:var(--soft);border-color:var(--brand);color:var(--deep)}
+.agenda li,.steps li,.f,.stat,.abs div{border:1px solid var(--line);box-shadow:0 2px 10px #28381410}
+.agenda li::before{background:var(--brand);color:#fff}
+.agenda b,.steps b{color:var(--title)}
+.steps li::before{background:var(--brand);color:#fff}
+.f{border-top:4px solid var(--accent)}
+.f h3{color:var(--brand)}
+.f .eq{color:var(--title)}
+.stat{border-bottom:5px solid var(--brand)}
+.stat b{color:var(--deep)}
+.abs dt{color:var(--brand)}
+.calc .res{color:var(--deep)}
+.calc .eqn{border-bottom:1px solid var(--line)}
+ul.big li::before{background:var(--accent)}
+.card li::before{background:var(--accent)}
+
+.tbl th,.tbl td{border-bottom:1px solid var(--line)}
+.tbl{background:#fff;border-radius:10px;overflow:hidden;box-shadow:0 2px 10px #28381410}
+.tbl thead th{background:var(--brand);color:#fff}
+.tbl tbody tr:nth-child(even){background:var(--soft)}
+.tbl.data tbody th,.cond th{color:var(--deep)}
+.tbl tr.sample td,.tbl tr.sample th{border-top:2px solid var(--accent);background:#d9a21b18}
+
+.diagram .blk rect{fill:#fff;stroke:var(--brand)}
+.diagram .blk.col rect{fill:var(--soft);stroke:var(--accent)}
+.diagram text{fill:var(--title)}
+.diagram .oven{fill:#d9a21b10;stroke:var(--accent)}
+.diagram .oven-t{fill:#8a5a00}
+.diagram .cap{fill:var(--muted)}
+
+.chromato{background:#fff;border:1px solid var(--line)}
+.chromato img{background:#fff}
+.grid4 figure{border:1px solid var(--line);background:#fff}
+.grid4 figcaption{color:var(--title)}
+#calcurve .axis{stroke:var(--muted)}
+#calcurve .grid{stroke:#0000001a}
+#calcurve .tick{fill:var(--muted)}
+#calcurve .line{stroke:var(--accent)}
+#calcurve .pt{fill:var(--brand);stroke:#fff}
+#calcurve .sm{fill:var(--rose);stroke:#fff}
+#calcurve .lbl{fill:var(--title);font-weight:700}
+
+.fields{color:var(--muted)}
+.fields i{color:var(--title)}
+.fields .ph{color:var(--ph)}
+
+/* Portada y cierre: degradado oliva */
+.cover{background:linear-gradient(135deg,var(--deep) 0%,var(--brand) 100%);color:#fff}
+.cover b,.cover strong,.cover h1{color:#fff}
+.cover .kicker{color:#f0c85a}
+.cover .subtitle,.cover .label{color:#dfe9c4}
+.cover .inst{color:#fff}
+.cover .ph{color:#ffe08a;background:#ffffff22}
+.cover-art{background:radial-gradient(circle at 35% 35%,#ffffff26,transparent 65%);border:2px solid #ffffff2e}
+.cover-art::after{border:2px dashed #f0c85a88}
+
+.progress{background:var(--accent)}
+.hud button{background:#ffffffee;color:var(--deep);border:1px solid var(--line)}
+.hud button:hover{background:var(--brand);color:#fff}
+#counter{color:var(--deep)}
+.tbl thead th{text-transform:none;letter-spacing:.02em}
