@@ -244,3 +244,22 @@ ul.big li::before{background:var(--accent)}
 .hud button:hover{background:var(--brand);color:#fff}
 #counter{color:var(--deep)}
 .tbl thead th{text-transform:none;letter-spacing:.02em}
+
+/* Esquemas de equipo */
+.eqsvg{width:100%;height:auto;display:block}
+.eqsvg .part{fill:#fff;stroke:var(--brand);stroke-width:2.5}
+.eqsvg .scr{fill:var(--soft);stroke:var(--brand);stroke-width:2}
+.eqsvg .oven{fill:#d9a21b10;stroke:var(--accent);stroke-width:2.5;stroke-dasharray:9 6}
+.eqsvg .coil ellipse{fill:none;stroke:var(--teal);stroke-width:3}
+.eqsvg .cyl rect{fill:var(--soft);stroke:var(--deep);stroke-width:2}
+.eqsvg .vial circle{fill:var(--accent);stroke:#8a5a00;stroke-width:1}
+.eqsvg .flow{stroke:var(--accent);stroke-width:3;fill:none}
+.eqsvg .mk{fill:var(--accent)}
+.eqsvg .lbl{fill:var(--ink);font-size:17px;font-family:var(--font)}
+.eqsvg .lbl.b{fill:var(--title);font-weight:700;font-size:18px}
+.eqsvg .lbl.sm{font-size:15px;fill:var(--muted)}
+.eqsvg .elec{fill:var(--teal)}
+.eqsvg .flame{fill:var(--accent);stroke:#b5473a;stroke-width:2}
+.eqsvg .jet{fill:var(--deep)}
+.note.src{font-size:14px;margin-top:6px}
+.fidwrap{align-items:center}
