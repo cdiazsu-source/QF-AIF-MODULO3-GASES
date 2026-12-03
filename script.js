@@ -103,6 +103,44 @@
     svg.innerHTML = o;
   })();
 
+  // Gráficas frente al split
+  (function splitCharts() {
+    const X = [5, 10, 20, 50];
+    const G = {
+      bz:  { hetp: [15.595, 12.912, 12.398, 9.868], N: [9618, 11617, 12098, 15200], T: [1.408, 1.491, 1.438, 1.392], Rs: [1.837, 2.041, 2.095, 2.337] },
+      tol: { hetp: [11.028, 9.626, 8.423, 6.687], N: [13602, 15583, 17809, 22431], T: [0.952, 1.020, 1.073, 1.124], Rs: [3.598, 3.936, 6.058, 6.764] }
+    };
+    const OUR = { bz: { hetp: 5.069, N: 30079, T: 1.349, Rs: 3.284 }, tol: { hetp: 4.031, N: 37455, T: 1.118, Rs: null } };
+    const defs = [['ch-rs', 'Rs', 'Resolución (Rs)', 1], ['ch-t', 'T', 'Factor de asimetría (T)', 2], ['ch-n', 'N', 'Platos teóricos (N)', 0], ['ch-h', 'hetp', 'HETP', 1]];
+    defs.forEach(function (d) {
+      const svg = document.getElementById(d[0]); if (!svg) return;
+      const k = d[1], dec = d[3];
+      const W = 540, H = 380, L = 70, R = 20, T = 40, B = 70;
+      const vals = G.bz[k].concat(G.tol[k]);
+      [OUR.bz[k], OUR.tol[k]].forEach(function (v) { if (v != null) vals.push(v); });
+      let lo = Math.min.apply(null, vals), hi = Math.max.apply(null, vals);
+      const pad = (hi - lo) * 0.12; lo = Math.max(0, lo - pad); hi += pad;
+      const px = function (i) { return L + 30 + i * (W - L - R - 60) / 3; };
+      const py = function (v) { return H - B - (v - lo) / (hi - lo) * (H - B - T); };
+      let o = '<text class="ctitle" x="' + (W / 2) + '" y="24" text-anchor="middle">' + d[2] + '</text>';
+      for (let t = 0; t <= 4; t++) {
+        const v = lo + (hi - lo) * t / 4;
+        o += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + py(v) + '" y2="' + py(v) + '"/><text class="tick" x="' + (L - 8) + '" y="' + (py(v) + 4) + '" text-anchor="end">' + v.toFixed(dec).replace('.', ',') + '</text>';
+      }
+      X.forEach(function (x, i) { o += '<text class="tick" x="' + px(i) + '" y="' + (H - B + 22) + '" text-anchor="middle">' + x + ':1</text>'; });
+      o += '<line class="axis" x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/><line class="axis" x1="' + L + '" y1="' + T + '" x2="' + L + '" y2="' + (H - B) + '"/>' +
+           '<text class="tick" x="' + (W / 2) + '" y="' + (H - 22) + '" text-anchor="middle">Relación de split</text>';
+      ['bz', 'tol'].forEach(function (s) {
+        const pts = G[s][k].map(function (v, i) { return px(i) + ',' + py(v); }).join(' ');
+        o += '<polyline class="ln ' + s + '" points="' + pts + '"/>';
+        G[s][k].forEach(function (v, i) { o += '<circle class="pt ' + s + '" cx="' + px(i) + '" cy="' + py(v) + '" r="6"/>'; });
+        const ov = OUR[s][k];
+        if (ov != null) { const cx = px(2) + 16, cy = py(ov); o += '<path class="dm ' + s + '" d="M' + cx + ' ' + (cy - 8) + ' L' + (cx + 8) + ' ' + cy + ' L' + cx + ' ' + (cy + 8) + ' L' + (cx - 8) + ' ' + cy + ' Z"/>'; }
+      });
+      svg.innerHTML = o;
+    });
+  })();
+
   window.addEventListener('resize', fit);
   fit();
   show((parseInt(location.hash.slice(1), 10) || 1) - 1);
