@@ -56,7 +56,7 @@
   <dl class="abs">
     <div><dt>Objetivo</dt><dd>Identificar y cuantificar benceno como solvente residual en la muestra M21 por cromatografía de gases.</dd></div>
     <div><dt>Fundamentación</dt><dd>Separación por reparto entre gas portador y fase estacionaria; cuantificación con estándar interno (tolueno).</dd></div>
-    <div><dt>Metodología</dt><dd>Curva de 4 niveles (65–970 ppm) en acetato de etilo, programa isotérmico, inyección de estándares y muestra.</dd></div>
+    <div><dt>Metodología</dt><dd>Curva de 4 niveles (65–970 ppm) en acetato de etilo, horno isotérmico a 50 °C, columna Rtx-5MS, FID, split 20.</dd></div>
     <div><dt>Resultados</dt><dd class="ph">[COMPLETAR: idoneidad, tR, ecuación de la curva, contenido hallado]</dd></div>
     <div><dt>Conclusiones</dt><dd class="ph">[COMPLETAR]</dd></div>
   </dl>
@@ -169,7 +169,7 @@
       <tr><td><b>MS</b> · espectrometría de masas</td><td>Prácticamente todos</td><td>Identificación estructural por espectro de masas</td></tr>
     </tbody>
   </table>
-  <p class="callout">Detector utilizado en la práctica: <span class="ph">[COMPLETAR]</span></p>
+  <p class="callout">Detector utilizado en la práctica: <b>FID a 250 °C</b> (apropiado para hidrocarburos aromáticos como benceno y tolueno)</p>
 </section>
 
 <!-- 8. PARAMETROS -->
@@ -195,11 +195,11 @@
     <div class="card"><h3>Solvente y material</h3><ul>
       <li><b>Acetato de etilo</b> como solvente de la curva</li>
       <li>Micropipetas y viales de 1–2 mL (volumen final de cada punto: 1000 µL)</li>
-      <li class="ph">[COMPLETAR: gases y pureza]</li></ul></div>
+      <li>Gases: He (portador), N<sub>2</sub> (makeup), H<sub>2</sub> y aire (FID)</li></ul></div>
     <div class="card"><h3>Equipo</h3><ul>
-      <li class="ph">[COMPLETAR: marca/modelo del cromatógrafo]</li>
-      <li class="ph">[COMPLETAR: columna]</li>
-      <li class="ph">[COMPLETAR: detector]</li></ul></div>
+      <li>Cromatógrafo de gases Shimadzu, inyector AOC-20i+s</li>
+      <li>Columna Rtx-5MS, 30 m × 0,25 mm × 0,25 µm</li>
+      <li>Detector FID a 250 °C</li></ul></div>
   </div>
 </section>
 
@@ -208,16 +208,17 @@
   <header><span class="num">10</span><h2>Método cromatográfico</h2></header>
   <table class="tbl cond">
     <tbody>
-      <tr><th>Columna</th><td class="ph">[COMPLETAR: fase, longitud × d.i. × película]</td></tr>
-      <tr><th>Fase móvil (gas) y flujo</th><td class="ph">[COMPLETAR]</td></tr>
-      <tr><th>Temperatura del inyector</th><td class="ph">[COMPLETAR]</td></tr>
-      <tr><th>Split y modo de corrida</th><td class="ph">[COMPLETAR: relación de split]</td></tr>
-      <tr><th>Volumen de inyección</th><td class="ph">[COMPLETAR: µL]</td></tr>
-      <tr><th>Programa / temperatura de columna</th><td><b>Isotérmico</b> <span class="ph">[COMPLETAR: temperatura del horno]</span></td></tr>
-      <tr><th>Detector y temperatura</th><td class="ph">[COMPLETAR]</td></tr>
-      <tr><th>Tiempo total de corrida</th><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Equipo</th><td>Cromatógrafo Shimadzu con inyector automático AOC-20i+s (jeringa de 10 µL)</td></tr>
+      <tr><th>Columna</th><td>Rtx-5MS, 30,0 m × 0,25 mm d.i. × 0,25 µm de película (T máx. 330 °C)</td></tr>
+      <tr><th>Gas portador</th><td>Helio, control por presión: 113,7 kPa · flujo de columna 1,50 mL/min · v lineal 34,0 cm/s</td></tr>
+      <tr><th>Inyector</th><td>150 °C · modo split, relación 20,0 · flujo total 34,5 mL/min · purga 3,0 mL/min</td></tr>
+      <tr><th>Inyección</th><td>1,0 µL · enjuagues: 3 con presolvente, 3 con solvente, 2 con muestra · modo normal</td></tr>
+      <tr><th>Horno</th><td><b>Isotérmico a 50 °C</b> (equilibrio 1,0 min)</td></tr>
+      <tr><th>Detector FID</th><td>250 °C · makeup N<sub>2</sub> 30 mL/min · H<sub>2</sub> 40 mL/min · aire 400 mL/min · adquisición 320 ms</td></tr>
+      <tr><th>Tiempo de corrida</th><td>4,00 min</td></tr>
     </tbody>
   </table>
+  <p class="note">Fuente: parámetros del método isotérmico en el software del equipo.</p>
 </section>
 
 <!-- 9b. SOLUCIONES MADRE -->
