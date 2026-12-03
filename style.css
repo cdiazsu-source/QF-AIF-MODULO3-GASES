@@ -130,3 +130,15 @@ ul.big li::before{content:"";position:absolute;left:0;top:21px;width:11px;height
     background:linear-gradient(135deg,var(--bg),var(--bg2));-webkit-print-color-adjust:exact;print-color-adjust:exact}
   .hud,.progress{display:none}
 }
+
+/* Integración formato de práctica */
+.inst{color:var(--ink);font-size:22px;margin-top:20px;line-height:1.5;position:relative;opacity:.9}
+.cover .subtitle{font-size:28px;max-width:760px}
+.calc .eqn{font-size:25px;padding:12px 0;border-bottom:1px solid #ffffff14;font-family:Cambria,"Times New Roman",serif}
+.calc .res{border:none;margin-top:6px;color:var(--accent);font-family:var(--font);font-size:21px}
+.tbl tr.sample td,.tbl tr.sample th{border-top:2px solid var(--accent)}
+.data th{text-align:center}
+.tbl.data tbody th{color:var(--teal);text-align:left}
+.fields{display:grid;grid-template-columns:1fr 1fr;gap:8px 32px;margin-top:20px;font-size:20px;color:var(--muted)}
+.fields i{font-style:normal;color:var(--ink)}
+.fields .ph{color:var(--ph)}

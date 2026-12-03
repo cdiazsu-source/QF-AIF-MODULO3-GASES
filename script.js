@@ -5,6 +5,8 @@
   const bar = document.getElementById('progress');
   let cur = 0;
 
+  slides.forEach((el, k) => { const n = el.querySelector('.num'); if (n) n.textContent = String(k + 1).padStart(2, '0'); });
+
   function fit() {
     const s = Math.min(window.innerWidth / 1280, window.innerHeight / 720);
     stage.style.transform = 'translate(-50%,-50%) scale(' + s + ')';

@@ -18,7 +18,8 @@
   <div class="cover-art" aria-hidden="true"></div>
   <p class="kicker">Análisis Instrumental Farmacéutico · Módulo III: Cromatografía</p>
   <h1>Cromatografía<br>de gases</h1>
-  <p class="subtitle">Presentación de la práctica de laboratorio</p>
+  <p class="subtitle">Ensayo III · Identificación y cuantificación: curva de calibración y muestra problema</p>
+  <p class="inst">Universidad Nacional de Colombia · Facultad de Ciencias · Departamento de Farmacia<br>Análisis Instrumental Farmacéutico Avanzado</p>
   <div class="cover-meta">
     <div>
       <span class="label">Estudiantes</span>
@@ -53,7 +54,7 @@
   <div class="two">
     <div class="card accent">
       <h3>Objetivo general</h3>
-      <p>Aplicar la cromatografía de gases para separar, identificar y/o cuantificar <span class="ph">[COMPLETAR: analito(s)]</span> en <span class="ph">[COMPLETAR: matriz / muestra]</span>.</p>
+      <p>Identificar y cuantificar <b>benceno</b> en una muestra problema por cromatografía de gases, mediante una curva de calibración con <b>tolueno como estándar interno</b>.</p>
     </div>
     <div class="card">
       <h3>Objetivos específicos</h3>
@@ -61,7 +62,8 @@
         <li>Reconocer los componentes de un cromatógrafo de gases y su función.</li>
         <li>Establecer las condiciones cromatográficas de la separación.</li>
         <li>Calcular parámetros de retención, eficiencia y resolución.</li>
-        <li class="ph">[COMPLETAR: identificación por tiempo de retención / cuantificación]</li>
+        <li>Identificar el analito comparando el t<sub>R</sub> del estándar externo con el de la muestra.</li>
+        <li>Construir la curva de calibración (4 niveles, 65–970 ppm) con la relación de áreas EE/EI y determinar la concentración de la muestra.</li>
       </ul>
     </div>
   </div>
@@ -168,23 +170,60 @@
   </div>
 </section>
 
-<!-- 9. MUESTRA -->
+<!-- 9. MATERIALES -->
 <section class="slide">
   <header><span class="num">09</span><h2>Muestra, reactivos y materiales</h2></header>
   <div class="three">
-    <div class="card"><h3>Muestra / analitos</h3><ul>
-      <li class="ph">[COMPLETAR: analito(s)]</li>
-      <li class="ph">[COMPLETAR: matriz o producto]</li>
-      <li class="ph">[COMPLETAR: preparación de la muestra]</li></ul></div>
-    <div class="card"><h3>Reactivos</h3><ul>
-      <li class="ph">[COMPLETAR: estándares]</li>
-      <li class="ph">[COMPLETAR: solvente / diluyente]</li>
+    <div class="card"><h3>Analito y estándares</h3><ul>
+      <li><b>Estándar externo (EE):</b> benceno, ρ = 0,88 kg/L, pureza 99,7 %</li>
+      <li><b>Estándar interno (EI):</b> tolueno, ρ = 0,87 kg/L, pureza 99,5 %</li>
+      <li><b>Muestra problema</b>, código <span class="ph">[COMPLETAR]</span></li></ul></div>
+    <div class="card"><h3>Solvente y material</h3><ul>
+      <li><b>Acetato de etilo</b> como solvente de la curva</li>
+      <li>Micropipetas y viales de 1–2 mL (volumen final de cada punto: 1000 µL)</li>
       <li class="ph">[COMPLETAR: gases y pureza]</li></ul></div>
-    <div class="card"><h3>Equipos y materiales</h3><ul>
+    <div class="card"><h3>Equipo</h3><ul>
       <li class="ph">[COMPLETAR: marca/modelo del cromatógrafo]</li>
-      <li class="ph">[COMPLETAR: material volumétrico, viales]</li>
-      <li class="ph">[COMPLETAR: balanza, otros]</li></ul></div>
+      <li class="ph">[COMPLETAR: columna]</li>
+      <li class="ph">[COMPLETAR: detector]</li></ul></div>
   </div>
+</section>
+
+<!-- 9b. SOLUCIONES MADRE -->
+<section class="slide">
+  <header><span class="num">10</span><h2>Preparación de las soluciones madre</h2></header>
+  <div class="two calc">
+    <div class="card accent">
+      <h3>Estándar interno · tolueno</h3>
+      <p class="eqn">0,87 kg/L × 10<sup>6</sup> mg/kg × 0,995 = <b>865 650 ppm</b></p>
+      <p class="eqn">× 20 µL / 1000 µL = <b>17 313 ppm</b></p>
+      <p class="eqn">× 120 µL / 1000 µL = <b>2077,56 ppm</b></p>
+      <p class="eqn res">Para 450 ppm en 1000 µL:<br>450 · 1000 / 2077,56 = <b>217 µL</b></p>
+    </div>
+    <div class="card accent">
+      <h3>Estándar externo · benceno</h3>
+      <p class="eqn">0,88 kg/L × 10<sup>6</sup> mg/kg × 0,997 = <b>877 360 ppm</b></p>
+      <p class="eqn">× 30 µL / 1000 µL = <b>26 320,8 ppm</b></p>
+      <p class="eqn">× 120 µL / 1000 µL = <b>3158,496 ppm</b></p>
+      <p class="eqn res">Para 65 ppm en 1000 µL:<br>65 · 1000 / 3158,496 = 20,58 ≈ <b>21 µL</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 9c. CURVA -->
+<section class="slide">
+  <header><span class="num">11</span><h2>Diseño de la curva de calibración</h2></header>
+  <table class="tbl data">
+    <thead><tr><th>Nivel</th><th>[Benceno] ppm</th><th>V EE (µL)</th><th>V EI (µL)</th><th>V acetato (µL)</th><th>V final (µL)</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>65</td><td>21</td><td>217</td><td>762</td><td>1000</td></tr>
+      <tr><td>2</td><td>339</td><td>107</td><td>217</td><td>676</td><td>1000</td></tr>
+      <tr><td>3</td><td>≈ 679*</td><td>215</td><td>217</td><td>568</td><td>1000</td></tr>
+      <tr><td>4</td><td>970</td><td>307</td><td>217</td><td>476</td><td>1000</td></tr>
+      <tr class="sample"><td>Muestra</td><td class="ph">[COMPLETAR]</td><td>—</td><td>217</td><td>703</td><td>1000</td></tr>
+    </tbody>
+  </table>
+  <p class="note">Cada punto: V<sub>EE</sub> × 3158,5 ppm / 1000 µL. El EI queda en ≈ 450 ppm en todos los viales. En la muestra, el volumen de muestra es el restante (≈ 80 µL). *Verificar contra el formato original.</p>
 </section>
 
 <!-- 10. CONDICIONES -->
@@ -207,11 +246,11 @@
 <section class="slide">
   <header><span class="num">11</span><h2>Procedimiento</h2></header>
   <ol class="steps">
-    <li><b>Preparación</b><span>Estándares y muestra <em class="ph">[COMPLETAR]</em></span></li>
+    <li><b>Preparación</b><span>Soluciones madre de benceno y tolueno; 4 niveles en acetato de etilo</span></li>
     <li><b>Acondicionamiento</b><span>Encendido, gases, estabilización del equipo</span></li>
     <li><b>Blanco</b><span>Inyección del solvente para verificar el sistema</span></li>
-    <li><b>Estándares</b><span>Inyección <em class="ph">[COMPLETAR: n.º de réplicas]</em></span></li>
-    <li><b>Muestra</b><span>Inyección <em class="ph">[COMPLETAR]</em></span></li>
+    <li><b>Estándares</b><span>Inyección de los 4 niveles (65–970 ppm) <em class="ph">[COMPLETAR: réplicas]</em></span></li>
+    <li><b>Muestra</b><span>Muestra problema con EI ≈ 450 ppm <em class="ph">[COMPLETAR: réplicas]</em></span></li>
     <li><b>Procesamiento</b><span>Integración de picos y cálculos</span></li>
   </ol>
 </section>
@@ -223,21 +262,41 @@
     <svg id="chromato" viewBox="0 0 1000 340" role="img" aria-label="Cromatograma ilustrativo"></svg>
     <div class="watermark">ILUSTRATIVO · reemplazar por el cromatograma real</div>
   </figure>
-  <p class="note center">Figura 1. Cromatograma de <span class="ph">[COMPLETAR: muestra/estándar]</span>. Identificación de picos: <span class="ph">[COMPLETAR]</span>.</p>
+  <p class="note center">Figura 1. Cromatograma de <span class="ph">[COMPLETAR: punto de la curva / muestra]</span>. Picos: benceno (EE) y tolueno (EI) <span class="ph">[COMPLETAR: t<sub>R</sub>]</span>.</p>
 </section>
 
-<!-- 13. TABLA RESULTADOS -->
+<!-- 13a. IDENTIFICACION -->
 <section class="slide">
-  <header><span class="num">13</span><h2>Resultados: datos cromatográficos</h2></header>
+  <header><span class="num">00</span><h2>Resultados: identificación</h2></header>
+  <p class="lead">Con una inyección de cualquier punto de la curva se compara el t<sub>R</sub> del estándar externo con el de la muestra.</p>
   <table class="tbl data">
-    <thead><tr><th>Pico</th><th>Compuesto</th><th>t<sub>R</sub> (min)</th><th>Área</th><th>N</th><th>R<sub>s</sub></th><th>T</th></tr></thead>
+    <thead><tr><th></th><th>t<sub>R</sub> EE (min)</th><th>t<sub>R</sub> EI (min)</th><th>Rtr</th></tr></thead>
     <tbody>
-      <tr><td>1</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr><td>2</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr><td>3</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><th>Materiales de referencia</th><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Muestra</th><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td></tr>
     </tbody>
   </table>
-  <p class="note center">Incluir, si aplica: curva de calibración, ecuación, R², concentración hallada y %RSD de las réplicas.</p>
+  <p class="callout">Porcentaje de error entre t<sub>R</sub> de la muestra y del EE: <span class="ph">[COMPLETAR] %</span> → ¿contiene benceno? <span class="ph">[COMPLETAR]</span></p>
+</section>
+
+<!-- 13b. CUANTIFICACION -->
+<section class="slide">
+  <header><span class="num">00</span><h2>Resultados: cuantificación</h2></header>
+  <table class="tbl data">
+    <thead><tr><th>[ppm]</th><th>Área EE (µV)</th><th>Área EI (µV)</th><th>Ra = EE / EI</th></tr></thead>
+    <tbody>
+      <tr><td>65</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>339</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>≈ 679</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>970</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr class="sample"><td>Muestra</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+    </tbody>
+  </table>
+  <div class="fields">
+    <span>Ecuación: <i class="ph">[COMPLETAR]</i></span><span>r: <i class="ph">[COMPLETAR]</i></span>
+    <span>Resultado: <i class="ph">[COMPLETAR] ppm</i></span><span>Conc. real: <i class="ph">[COMPLETAR] ppm</i></span>
+    <span>% error: <i class="ph">[COMPLETAR]</i></span><span>Código muestra: <i class="ph">[COMPLETAR]</i></span>
+  </div>
 </section>
 
 <!-- 14. IDONEIDAD -->
@@ -256,10 +315,10 @@
 <section class="slide">
   <header><span class="num">15</span><h2>Discusión</h2></header>
   <ul class="big">
-    <li>Orden de elución frente a la volatilidad y polaridad de los analitos: <span class="ph">[COMPLETAR]</span></li>
+    <li>Orden de elución benceno/tolueno frente a su volatilidad (p. eb. 80 °C y 111 °C): <span class="ph">[COMPLETAR]</span></li>
     <li>Calidad de la separación (resolución, simetría, eficiencia): <span class="ph">[COMPLETAR]</span></li>
     <li>Efecto de las condiciones (temperatura, flujo, fase estacionaria): <span class="ph">[COMPLETAR]</span></li>
-    <li>Fuentes de error y limitaciones observadas: <span class="ph">[COMPLETAR]</span></li>
+    <li>Fuentes de error (micropipeteo de volúmenes pequeños, linealidad de la curva, pureza de estándares): <span class="ph">[COMPLETAR]</span></li>
     <li>Comparación con valores de referencia / literatura: <span class="ph">[COMPLETAR]</span></li>
   </ul>
 </section>
