@@ -82,6 +82,27 @@
     svg.innerHTML = out;
   })();
 
+  // Curva de calibración
+  (function calcurve() {
+    const svg = document.getElementById('calcurve');
+    if (!svg) return;
+    const W = 1000, H = 400, L = 80, R = 30, T = 20, B = 55;
+    const pts = [[65, 0.02332], [339, 0.13712], [679, 0.29646], [970, 0.56827]];
+    const m = 5.8698e-4, b = -0.044973, sm = [187.9, 0.06532];
+    const X = c => L + c / 1100 * (W - L - R), Y = v => H - B - v / 0.65 * (H - B - T);
+    let o = '';
+    for (let v = 0; v <= 0.6; v += 0.1) o += '<line class="grid" x1="' + L + '" x2="' + (W - R) + '" y1="' + Y(v) + '" y2="' + Y(v) + '"/><text class="tick" x="' + (L - 10) + '" y="' + (Y(v) + 5) + '" text-anchor="end">' + v.toFixed(1) + '</text>';
+    for (let c = 0; c <= 1000; c += 200) o += '<text class="tick" x="' + X(c) + '" y="' + (H - B + 24) + '" text-anchor="middle">' + c + '</text>';
+    o += '<line class="axis" x1="' + L + '" y1="' + (H - B) + '" x2="' + (W - R) + '" y2="' + (H - B) + '"/><line class="axis" x1="' + L + '" y1="' + T + '" x2="' + L + '" y2="' + (H - B) + '"/>' +
+         '<text class="tick" x="' + (W / 2) + '" y="' + (H - 8) + '" text-anchor="middle">Concentración de benceno (ppm)</text>' +
+         '<text class="tick" transform="translate(20 ' + (H / 2) + ') rotate(-90)" text-anchor="middle">Ra = área EE / área EI</text>' +
+         '<line class="line" x1="' + X(0) + '" y1="' + Y(b) + '" x2="' + X(1050) + '" y2="' + Y(m * 1050 + b) + '"/>';
+    pts.forEach(p => { o += '<circle class="pt" cx="' + X(p[0]) + '" cy="' + Y(p[1]) + '" r="7"/>'; });
+    o += '<line stroke="#ff5d73" stroke-dasharray="5 4" x1="' + L + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + Y(sm[1]) + '"/><line stroke="#ff5d73" stroke-dasharray="5 4" x1="' + X(sm[0]) + '" x2="' + X(sm[0]) + '" y1="' + Y(sm[1]) + '" y2="' + (H - B) + '"/>' +
+         '<circle class="sm" cx="' + X(sm[0]) + '" cy="' + Y(sm[1]) + '" r="8"/><text class="lbl" x="' + (X(sm[0]) + 14) + '" y="' + (Y(sm[1]) - 10) + '">M21 ≈ 188 ppm</text>';
+    svg.innerHTML = o;
+  })();
+
   window.addEventListener('resize', fit);
   fit();
   show((parseInt(location.hash.slice(1), 10) || 1) - 1);

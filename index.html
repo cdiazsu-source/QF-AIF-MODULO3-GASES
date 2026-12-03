@@ -57,7 +57,7 @@
     <div><dt>Objetivo</dt><dd>Identificar y cuantificar benceno como solvente residual en la muestra M21 por cromatografía de gases.</dd></div>
     <div><dt>Fundamentación</dt><dd>Separación por reparto entre gas portador y fase estacionaria; cuantificación con estándar interno (tolueno).</dd></div>
     <div><dt>Metodología</dt><dd>Curva de 4 niveles (65–970 ppm) en acetato de etilo, horno isotérmico a 50 °C, columna Rtx-5MS, FID, split 20.</dd></div>
-    <div><dt>Resultados</dt><dd class="ph">[COMPLETAR: idoneidad, tR, ecuación de la curva, contenido hallado]</dd></div>
+    <div><dt>Resultados</dt><dd>Idoneidad cumplida (R<sub>s</sub> 3,28; T 1,35; %RSD de Ra 0,29 %). Benceno identificado en M21 (t<sub>R</sub> 2,323 min). Curva: Ra = 5,87×10<sup>−4</sup>·C − 0,0450 (r = 0,981); ≈ 188 ppm de benceno en el vial.</dd></div>
     <div><dt>Conclusiones</dt><dd class="ph">[COMPLETAR]</dd></div>
   </dl>
 </section>
@@ -274,14 +274,19 @@
 
 <!-- 14. IDONEIDAD -->
 <section class="slide">
-  <header><span class="num">14</span><h2>Resultados: idoneidad del sistema</h2></header>
-  <p class="lead">Antes de analizar muestras se verifica que el sistema cromatográfico es adecuado. Criterios habituales (según la monografía o método aplicable, p. ej. USP &lt;621&gt;):</p>
-  <div class="three">
-    <div class="stat"><span>R<sub>s</sub></span><b>≥ 2,0</b><p>Resolución entre picos críticos</p></div>
-    <div class="stat"><span>T</span><b>≤ 2,0</b><p>Factor de asimetría</p></div>
-    <div class="stat"><span>%RSD</span><b>≤ 2,0 %</b><p>Repetibilidad de inyecciones del estándar</p></div>
-  </div>
-  <p class="callout">Valores obtenidos en la práctica: <span class="ph">[COMPLETAR]</span></p>
+  <header><span class="num">00</span><h2>Resultados: idoneidad del sistema</h2></header>
+  <p class="lead">Tres inyecciones del nivel 3 (≈ 679 ppm). Criterios (USP &lt;621&gt;): R<sub>s</sub> ≥ 2,0 · T ≤ 2,0 · %RSD ≤ 2,0 %. Valores del benceno.</p>
+  <table class="tbl data">
+    <thead><tr><th>Inyección</th><th>t<sub>R</sub> (min)</th><th>Área</th><th>Ra</th><th>R<sub>s</sub></th><th>T</th><th>N</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td>2,323</td><td>119 203</td><td>0,2974</td><td>3,359</td><td>1,342</td><td>35 517</td></tr>
+      <tr><td>2</td><td>2,324</td><td>118 071</td><td>0,2957</td><td>3,206</td><td>1,357</td><td>26 229</td></tr>
+      <tr><td>3</td><td>2,324</td><td>117 683</td><td>0,2963</td><td>3,286</td><td>1,349</td><td>28 491</td></tr>
+      <tr class="sample"><td><b>Media</b></td><td>2,324</td><td>118 319</td><td>0,2965</td><td>3,28</td><td>1,35</td><td>30 079</td></tr>
+      <tr><td><b>%RSD</b></td><td>0,02</td><td>0,67</td><td>0,29</td><td>2,3</td><td>0,56</td><td>16</td></tr>
+    </tbody>
+  </table>
+  <p class="callout">Cumple: R<sub>s</sub> &gt; 2, T &lt; 2 y %RSD del área y de Ra &lt; 2 %. R<sub>s</sub> es respecto al pico anterior (solvente).</p>
 </section>
 
 <!-- SPLIT -->
@@ -290,56 +295,72 @@
   <table class="tbl data">
     <thead><tr><th>Relación de split</th><th>Resolución (R<sub>s</sub>)</th><th>Asimetría (T)</th><th>Platos teóricos (N)</th></tr></thead>
     <tbody>
-      <tr><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td><b>20</b> (este grupo, benceno)</td><td>3,28</td><td>1,35</td><td>30 079</td></tr>
       <tr><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
       <tr><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
     </tbody>
   </table>
-  <p class="note">Curvas de R<sub>s</sub>, T y N frente al split, con los resultados del grupo que corrió cada split (todos los grupos construyen estas curvas). Insertar las tres gráficas.</p>
+  <p class="note">Fila de split 20: media de 3 inyecciones del nivel 3. Los demás splits los corrieron otros grupos. Curvas de R<sub>s</sub>, T y N frente al split, con los resultados del grupo que corrió cada split (todos los grupos construyen estas curvas). Insertar las tres gráficas.</p>
 </section>
 
 <!-- 12. CROMATOGRAMA -->
 <section class="slide">
-  <header><span class="num">12</span><h2>Resultados: cromatograma</h2></header>
-  <figure class="chromato">
-    <svg id="chromato" viewBox="0 0 1000 340" role="img" aria-label="Cromatograma ilustrativo"></svg>
-    <div class="watermark">ILUSTRATIVO · reemplazar por el cromatograma real</div>
-  </figure>
-  <p class="note center">Figura 1. Cromatograma de <span class="ph">[COMPLETAR: blanco / idoneidad / estándar / muestra M21]</span>. Picos: benceno (EE) y tolueno (EI) <span class="ph">[COMPLETAR: t<sub>R</sub>]</span>.</p>
+  <header><span class="num">00</span><h2>Resultados: cromatograma de la muestra M21</h2></header>
+  <figure class="chromato"><img src="img/cromatograma_muestra.png" alt="Cromatograma de la muestra M21"></figure>
+  <p class="note center">Figura 1. Muestra M21 (1 µL, FID, 50 °C isotérmico). Solvente (acetato de etilo) 2,055 min · <b>benceno 2,323 min</b> · <b>tolueno (EI) 3,589 min</b>.</p>
+</section>
+
+<!-- 12b. ESTANDARES -->
+<section class="slide">
+  <header><span class="num">00</span><h2>Resultados: cromatogramas de la curva</h2></header>
+  <div class="grid4">
+    <figure><img src="img/cromatograma_n1.png" alt="Nivel 1"><figcaption>Nivel 1 · 65 ppm</figcaption></figure>
+    <figure><img src="img/cromatograma_n2.png" alt="Nivel 2"><figcaption>Nivel 2 · 339 ppm</figcaption></figure>
+    <figure><img src="img/cromatograma_n3.png" alt="Nivel 3"><figcaption>Nivel 3 · ≈ 679 ppm</figcaption></figure>
+    <figure><img src="img/cromatograma_n4.png" alt="Nivel 4"><figcaption>Nivel 4 · 970 ppm</figcaption></figure>
+  </div>
+  <p class="note center">Blanco (acetato de etilo): <span class="ph">[COMPLETAR: incluir si se corrió]</span></p>
 </section>
 
 <!-- 13a. IDENTIFICACION -->
 <section class="slide">
   <header><span class="num">00</span><h2>Resultados: identificación</h2></header>
-  <p class="lead">Con una inyección de cualquier punto de la curva se compara el t<sub>R</sub> del estándar externo con el de la muestra.</p>
+  <p class="lead">Se compara el t<sub>R</sub> del estándar externo (benceno) con el del pico de la muestra. Rtr = t<sub>R</sub>(benceno) / t<sub>R</sub>(tolueno).</p>
   <table class="tbl data">
-    <thead><tr><th></th><th>t<sub>R</sub> EE (min)</th><th>t<sub>R</sub> EI (min)</th><th>Rtr</th></tr></thead>
+    <thead><tr><th></th><th>t<sub>R</sub> benceno (min)</th><th>t<sub>R</sub> tolueno, EI (min)</th><th>Rtr</th></tr></thead>
     <tbody>
-      <tr><th>Materiales de referencia</th><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td></tr>
-      <tr><th>Muestra</th><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Material de referencia (media de 6 inyecciones)</th><td>2,324</td><td>3,594</td><td>0,6467</td></tr>
+      <tr><th>Muestra M21</th><td>2,323</td><td>3,589</td><td>0,6473</td></tr>
     </tbody>
   </table>
-  <p class="callout">Porcentaje de error entre t<sub>R</sub> de la muestra y del EE: <span class="ph">[COMPLETAR] %</span> → ¿contiene benceno? <span class="ph">[COMPLETAR]</span></p>
+  <p class="callout">Error entre t<sub>R</sub> de la muestra y del estándar: <b>0,05 %</b> → la muestra <b>contiene benceno</b>.</p>
 </section>
 
 <!-- 13b. CUANTIFICACION -->
 <section class="slide">
   <header><span class="num">00</span><h2>Resultados: cuantificación</h2></header>
   <table class="tbl data">
-    <thead><tr><th>[ppm]</th><th>Área EE (µV)</th><th>Área EI (µV)</th><th>Ra = EE / EI</th></tr></thead>
+    <thead><tr><th>[ppm]</th><th>Área EE (µV·s)</th><th>Área EI (µV·s)</th><th>Ra = EE / EI</th></tr></thead>
     <tbody>
-      <tr><td>65</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr><td>339</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr><td>≈ 679</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr><td>970</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
-      <tr class="sample"><td>Muestra</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>65</td><td>8 808</td><td>377 654</td><td>0,02332</td></tr>
+      <tr><td>339</td><td>53 011</td><td>386 589</td><td>0,13712</td></tr>
+      <tr><td>≈ 679 (media de 3)</td><td>118 319</td><td>399 101</td><td>0,29646</td></tr>
+      <tr><td>970</td><td>186 687</td><td>328 521</td><td>0,56827</td></tr>
+      <tr class="sample"><td>Muestra M21</td><td>21 491</td><td>329 004</td><td>0,06532</td></tr>
     </tbody>
   </table>
   <div class="fields">
-    <span>Ecuación: <i class="ph">[COMPLETAR]</i></span><span>r: <i class="ph">[COMPLETAR]</i></span>
-    <span>Resultado: <i class="ph">[COMPLETAR] ppm</i></span><span>Conc. real: <i class="ph">[COMPLETAR] ppm</i></span>
-    <span>% error: <i class="ph">[COMPLETAR]</i></span><span>Código muestra: <i>M21</i></span>
+    <span>Ecuación: <i>Ra = 5,87×10<sup>−4</sup>·[ppm] − 0,0450</i></span><span>r: <i>0,981</i> (R² = 0,962)</span>
+    <span>Resultado en el vial: <i>≈ 188 ppm</i></span><span>Código muestra: <i>M21</i></span>
+    <span>Conc. real: <i class="ph">[COMPLETAR] ppm</i></span><span>% error: <i class="ph">[COMPLETAR]</i></span>
   </div>
+</section>
+
+<!-- 13c. CURVA GRAFICA -->
+<section class="slide">
+  <header><span class="num">00</span><h2>Curva de calibración</h2></header>
+  <figure class="chromato"><svg id="calcurve" viewBox="0 0 1000 400" role="img" aria-label="Curva de calibración Ra frente a concentración"></svg></figure>
+  <p class="note center">Ra = 5,87×10<sup>−4</sup>·C − 0,0450 · r = 0,981. La muestra M21 (Ra 0,0653) interpola en ≈ 188 ppm.</p>
 </section>
 
 <!-- CALCULOS -->
@@ -347,28 +368,29 @@
   <header><span class="num">00</span><h2>Ejemplo de cálculos</h2></header>
   <div class="two calc">
     <div class="card accent">
-      <h3>Curva y concentración</h3>
-      <p class="eqn">Ra = m · [benceno] + b</p>
-      <p class="eqn">[benceno]<sub>vial</sub> = (Ra<sub>M21</sub> − b) / m</p>
-      <p class="eqn res"><span class="ph">[COMPLETAR: valores de M21]</span></p>
+      <h3>Concentración en el vial</h3>
+      <p class="eqn">Ra<sub>M21</sub> = 21 491 / 329 004 = 0,06532</p>
+      <p class="eqn">C = (Ra − b) / m = (0,06532 + 0,0450) / 5,87×10<sup>−4</sup></p>
+      <p class="eqn res">C<sub>vial</sub> ≈ <b>188 ppm</b></p>
     </div>
     <div class="card accent">
-      <h3>Factor de dilución y contenido por tableta</h3>
-      <p class="eqn">Muestra M21: ≈ 80 µL en 1000 µL → FD ≈ 12,5</p>
-      <p class="eqn">Contenido = [benceno] · FD · (V / masa) · masa tableta</p>
-      <p class="eqn res"><span class="ph">[COMPLETAR: ajustar al procedimiento y resolver]</span></p>
+      <h3>Factor de dilución y contenido</h3>
+      <p class="eqn">Muestra ≈ 80 µL en 1000 µL → FD = 12,5</p>
+      <p class="eqn">C<sub>muestra</sub> = 188 × 12,5 ≈ <b>2 350 ppm</b></p>
+      <p class="eqn res">Contenido por tableta: <span class="ph">[COMPLETAR: masa/volumen de la muestra]</span></p>
     </div>
   </div>
+  <p class="note">El volumen de muestra (≈ 80 µL) se dedujo por diferencia (1000 − 217 − 703 µL); confirmar con el formato.</p>
 </section>
 
 <!-- 15. DISCUSION -->
 <section class="slide">
   <header><span class="num">15</span><h2>Discusión</h2></header>
   <ul class="big">
-    <li>Orden de elución benceno/tolueno frente a su volatilidad (p. eb. 80 °C y 111 °C): <span class="ph">[COMPLETAR]</span></li>
-    <li>Calidad de la separación (resolución, simetría, eficiencia): <span class="ph">[COMPLETAR]</span></li>
+    <li>El benceno (p. eb. 80 °C) eluye antes que el tolueno (111 °C), como se espera en una fase apolar donde domina la volatilidad.</li>
+    <li>Separación adecuada: R<sub>s</sub> ≈ 3,3, T ≈ 1,35 y N ≈ 30 000 para el benceno; el sistema cumple los criterios de idoneidad.</li>
     <li>Efecto de las condiciones (temperatura, flujo, fase estacionaria): <span class="ph">[COMPLETAR]</span></li>
-    <li>Fuentes de error (micropipeteo de volúmenes pequeños, linealidad de la curva, pureza de estándares): <span class="ph">[COMPLETAR]</span></li>
+    <li>Linealidad limitada (r = 0,981) y área del EI menor en el nivel 4 y en M21 (≈ 329 000) que en los niveles 1–3 (≈ 380 000–400 000): posible error de micropipeteo del EI. <span class="ph">[COMPLETAR]</span></li>
     <li>Comparación con valores de referencia / literatura: <span class="ph">[COMPLETAR]</span></li>
   </ul>
 </section>
@@ -387,8 +409,8 @@
 <section class="slide">
   <header><span class="num">17</span><h2>Conclusiones</h2></header>
   <ul class="big concl">
-    <li class="ph">[COMPLETAR: conclusión 1 — ligada al objetivo general]</li>
-    <li class="ph">[COMPLETAR: conclusión 2 — calidad de la separación]</li>
+    <li>El benceno se identificó en la muestra M21 por su t<sub>R</sub> (2,323 min; error de 0,05 % frente al estándar).</li>
+    <li>El sistema cumplió la idoneidad (R<sub>s</sub> &gt; 2, T &lt; 2, %RSD &lt; 2 %), con buena separación de benceno y tolueno.</li>
     <li class="ph">[COMPLETAR: conclusión 3 — identificación / cuantificación]</li>
     <li class="ph">[COMPLETAR: conclusión 4 — cumplimiento de especificaciones del solvente residual]</li>
     <li>La cromatografía de gases es una técnica selectiva, sensible y de gran utilidad en el control de calidad farmacéutico.</li>
