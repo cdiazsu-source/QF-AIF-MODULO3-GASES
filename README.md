@@ -21,7 +21,7 @@ Cada diapositiva tiene enlace directo (`index.html#12`). Para exportar a PDF: im
 
 ## Anexos
 
-La carpeta `anexos/` reúne los reportes originales del equipo (`G1_Jeremy_*.pdf`, corridas 15 a 21 del 26/11/2026), los PDF del grupo 2 usados para el split (`G2_Johan_M3_SP*.pdf`), el formato de la práctica (`formato_practica.jpg`), `datos_originales.csv` y `hoja_de_calculo.xlsx` (con fórmulas). En la presentación, los anexos A a C resumen estos datos y los cálculos con sus factores de conversión.
+La carpeta `anexos/` reúne los reportes originales del equipo (`G1_Jeremy_*.pdf`, corridas 15 a 21 del 26/11/2026), los PDF del grupo 2 usados para el split (`G2_Johan_M3_SP*.pdf`), el formato de la práctica (`formato_practica.jpg`), `datos_originales.csv` y `hoja_de_calculo.xlsx` (con fórmulas) y sus capturas (`captura_*.png`). En la presentación, los anexos A a C resumen estos datos y los cálculos con sus factores de conversión.
 
 ## Publicación
 

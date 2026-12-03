@@ -292,3 +292,5 @@ ul.big li::before{background:var(--accent)}
 .annex-img figure{margin:0;padding:6px;text-align:center}
 .annex-img img{height:470px;width:100%;object-fit:contain}
 .annex-img figcaption{font-size:16px;color:var(--muted);margin-top:6px}
+.sheet1{margin:0 auto;padding:10px;width:fit-content;max-width:100%}
+.sheet1 img{max-height:430px;width:auto;max-width:100%;display:block;margin:0 auto}
