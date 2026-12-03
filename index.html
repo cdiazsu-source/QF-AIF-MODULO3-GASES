@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Práctica de Cromatografía de Gases · Análisis Instrumental Farmacéutico</title>
+<meta name="description" content="Presentación de la práctica de cromatografía de gases. Análisis Instrumental Farmacéutico, Módulo III: Cromatografía.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="progress" id="progress"></div>
+
+<main class="stage" id="stage" aria-live="polite">
+
+<!-- 1. PORTADA -->
+<section class="slide cover">
+  <div class="cover-art" aria-hidden="true"></div>
+  <p class="kicker">Análisis Instrumental Farmacéutico · Módulo III: Cromatografía</p>
+  <h1>Cromatografía<br>de gases</h1>
+  <p class="subtitle">Presentación de la práctica de laboratorio</p>
+  <div class="cover-meta">
+    <div>
+      <span class="label">Estudiantes</span>
+      <strong>Jeremy Nieto</strong>
+      <strong>Cesar Diaz</strong>
+    </div>
+    <div>
+      <span class="label">Docente</span>
+      <strong class="ph">[COMPLETAR]</strong>
+      <span class="label mt">Fecha</span>
+      <strong class="ph">[COMPLETAR]</strong>
+    </div>
+  </div>
+</section>
+
+<!-- 2. CONTENIDO -->
+<section class="slide">
+  <header><span class="num">02</span><h2>Contenido</h2></header>
+  <ol class="agenda">
+    <li><b>Objetivos</b><span>Qué buscamos con la práctica</span></li>
+    <li><b>Fundamento teórico</b><span>Principio, instrumentación y detectores</span></li>
+    <li><b>Parámetros cromatográficos</b><span>Retención, eficiencia y resolución</span></li>
+    <li><b>Parte experimental</b><span>Muestra, condiciones y procedimiento</span></li>
+    <li><b>Resultados y discusión</b><span>Cromatograma, datos y análisis</span></li>
+    <li><b>Aplicaciones y conclusiones</b><span>Relevancia en la industria farmacéutica</span></li>
+  </ol>
+</section>
+
+<!-- 3. OBJETIVOS -->
+<section class="slide">
+  <header><span class="num">03</span><h2>Objetivos</h2></header>
+  <div class="two">
+    <div class="card accent">
+      <h3>Objetivo general</h3>
+      <p>Aplicar la cromatografía de gases para separar, identificar y/o cuantificar <span class="ph">[COMPLETAR: analito(s)]</span> en <span class="ph">[COMPLETAR: matriz / muestra]</span>.</p>
+    </div>
+    <div class="card">
+      <h3>Objetivos específicos</h3>
+      <ul>
+        <li>Reconocer los componentes de un cromatógrafo de gases y su función.</li>
+        <li>Establecer las condiciones cromatográficas de la separación.</li>
+        <li>Calcular parámetros de retención, eficiencia y resolución.</li>
+        <li class="ph">[COMPLETAR: identificación por tiempo de retención / cuantificación]</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 4. PRINCIPIO -->
+<section class="slide">
+  <header><span class="num">04</span><h2>Fundamento: ¿cómo separa la CG?</h2></header>
+  <div class="two">
+    <div>
+      <ul class="big">
+        <li>La muestra se <b>vaporiza</b> y es arrastrada por una <b>fase móvil gaseosa</b> inerte (He, N<sub>2</sub> o H<sub>2</sub>).</li>
+        <li>Los analitos se distribuyen entre la fase móvil y una <b>fase estacionaria</b> líquida o sólida dentro de la columna.</li>
+        <li>Cada compuesto interactúa distinto: el que más se retiene, <b>sale más tarde</b>.</li>
+        <li>Requisito: analitos <b>volátiles y térmicamente estables</b> (o derivatizables).</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Factores que gobiernan la retención</h3>
+      <div class="chips">
+        <span>Punto de ebullición</span>
+        <span>Polaridad del analito</span>
+        <span>Polaridad de la fase estacionaria</span>
+        <span>Temperatura de la columna</span>
+        <span>Flujo del gas portador</span>
+      </div>
+      <p class="note">«Lo semejante disuelve lo semejante»: analitos polares se retienen más en fases polares.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 5. INSTRUMENTACION -->
+<section class="slide">
+  <header><span class="num">05</span><h2>Instrumentación de un cromatógrafo de gases</h2></header>
+  <svg class="diagram" viewBox="0 0 1100 300" role="img" aria-label="Diagrama de bloques de un cromatógrafo de gases">
+    <defs>
+      <marker id="arr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#f2a900"/></marker>
+    </defs>
+    <rect x="395" y="40" width="330" height="220" rx="18" class="oven"/>
+    <text x="560" y="62" text-anchor="middle" class="oven-t">HORNO (control de temperatura)</text>
+    <g class="blk"><rect x="10" y="105" width="150" height="90" rx="12"/><text x="85" y="145" text-anchor="middle">Gas</text><text x="85" y="168" text-anchor="middle">portador</text></g>
+    <g class="blk"><rect x="215" y="105" width="150" height="90" rx="12"/><text x="290" y="145" text-anchor="middle">Inyector</text><text x="290" y="168" text-anchor="middle">(split / splitless)</text></g>
+    <g class="blk col"><rect x="420" y="105" width="280" height="90" rx="45"/><text x="560" y="145" text-anchor="middle">Columna</text><text x="560" y="168" text-anchor="middle">capilar</text></g>
+    <g class="blk"><rect x="775" y="105" width="150" height="90" rx="12"/><text x="850" y="145" text-anchor="middle">Detector</text><text x="850" y="168" text-anchor="middle">(FID, TCD, MS…)</text></g>
+    <g class="blk"><rect x="960" y="105" width="130" height="90" rx="12"/><text x="1025" y="145" text-anchor="middle">Datos</text><text x="1025" y="168" text-anchor="middle">cromatograma</text></g>
+    <g stroke="#f2a900" stroke-width="3" marker-end="url(#arr)">
+      <line x1="160" y1="150" x2="212" y2="150"/><line x1="365" y1="150" x2="417" y2="150"/>
+      <line x1="700" y1="150" x2="772" y2="150"/><line x1="925" y1="150" x2="957" y2="150"/>
+    </g>
+    <text x="290" y="235" text-anchor="middle" class="cap">Muestra ↓ (jeringa / autoinyector)</text>
+    <line x1="290" y1="205" x2="290" y2="198" stroke="#f2a900" stroke-width="3" marker-end="url(#arr)"/>
+  </svg>
+  <p class="note center">Flujo: gas portador → inyección → separación en la columna (horno) → detección → señal vs. tiempo.</p>
+</section>
+
+<!-- 6. COLUMNA E INYECCION -->
+<section class="slide">
+  <header><span class="num">06</span><h2>Inyector y columna</h2></header>
+  <div class="two">
+    <div class="card">
+      <h3>Inyección</h3>
+      <ul>
+        <li><b>Split:</b> solo una fracción llega a la columna; para muestras concentradas.</li>
+        <li><b>Splitless:</b> toda la muestra ingresa; para trazas.</li>
+        <li><b>Headspace:</b> se analiza la fase vapor sobre la muestra (p. ej. solventes residuales).</li>
+        <li>Temperatura del inyector suficiente para vaporizar sin degradar.</li>
+      </ul>
+    </div>
+    <div class="card">
+      <h3>Columna capilar</h3>
+      <ul>
+        <li>Tubo de sílice fundida (≈ 15–60 m; 0,25–0,53 mm d.i.).</li>
+        <li>Película de fase estacionaria: <b>apolar</b> (p. ej. polidimetilsiloxano), <b>intermedia</b> o <b>polar</b> (polietilenglicol).</li>
+        <li>Programación de temperatura: <b>isotérmica</b> o con <b>rampa</b>.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- 7. DETECTORES -->
+<section class="slide">
+  <header><span class="num">07</span><h2>Detectores en cromatografía de gases</h2></header>
+  <table class="tbl">
+    <thead><tr><th>Detector</th><th>Respuesta a</th><th>Característica</th></tr></thead>
+    <tbody>
+      <tr><td><b>FID</b> · ionización de llama</td><td>Compuestos orgánicos (C–H)</td><td>Muy usado, robusto, amplio intervalo lineal</td></tr>
+      <tr><td><b>TCD</b> · conductividad térmica</td><td>Casi todos los compuestos</td><td>Universal, no destructivo, menos sensible</td></tr>
+      <tr><td><b>ECD</b> · captura de electrones</td><td>Halogenados, nitro</td><td>Muy sensible y selectivo</td></tr>
+      <tr><td><b>MS</b> · espectrometría de masas</td><td>Prácticamente todos</td><td>Identificación estructural por espectro de masas</td></tr>
+    </tbody>
+  </table>
+  <p class="callout">Detector utilizado en la práctica: <span class="ph">[COMPLETAR]</span></p>
+</section>
+
+<!-- 8. PARAMETROS -->
+<section class="slide">
+  <header><span class="num">08</span><h2>Parámetros cromatográficos</h2></header>
+  <div class="formulas">
+    <div class="f"><h3>Factor de retención</h3><p class="eq">k = (t<sub>R</sub> − t<sub>0</sub>) / t<sub>0</sub></p><p>Cuánto se retiene el analito respecto al tiempo muerto.</p></div>
+    <div class="f"><h3>Selectividad</h3><p class="eq">α = k<sub>2</sub> / k<sub>1</sub></p><p>Capacidad del sistema de diferenciar dos analitos.</p></div>
+    <div class="f"><h3>Eficiencia (platos teóricos)</h3><p class="eq">N = 16 (t<sub>R</sub> / W)<sup>2</sup></p><p>W: ancho del pico en la base. También N = 5,54 (t<sub>R</sub> / W<sub>½</sub>)<sup>2</sup>.</p></div>
+    <div class="f"><h3>Resolución</h3><p class="eq">R<sub>s</sub> = 2 (t<sub>R2</sub> − t<sub>R1</sub>) / (W<sub>1</sub> + W<sub>2</sub>)</p><p>R<sub>s</sub> ≥ 1,5 indica separación a línea base.</p></div>
+    <div class="f"><h3>Factor de asimetría</h3><p class="eq">T = W<sub>0,05</sub> / 2f</p><p>Valores cercanos a 1 indican picos simétricos.</p></div>
+  </div>
+</section>
+
+<!-- 9. MUESTRA -->
+<section class="slide">
+  <header><span class="num">09</span><h2>Muestra, reactivos y materiales</h2></header>
+  <div class="three">
+    <div class="card"><h3>Muestra / analitos</h3><ul>
+      <li class="ph">[COMPLETAR: analito(s)]</li>
+      <li class="ph">[COMPLETAR: matriz o producto]</li>
+      <li class="ph">[COMPLETAR: preparación de la muestra]</li></ul></div>
+    <div class="card"><h3>Reactivos</h3><ul>
+      <li class="ph">[COMPLETAR: estándares]</li>
+      <li class="ph">[COMPLETAR: solvente / diluyente]</li>
+      <li class="ph">[COMPLETAR: gases y pureza]</li></ul></div>
+    <div class="card"><h3>Equipos y materiales</h3><ul>
+      <li class="ph">[COMPLETAR: marca/modelo del cromatógrafo]</li>
+      <li class="ph">[COMPLETAR: material volumétrico, viales]</li>
+      <li class="ph">[COMPLETAR: balanza, otros]</li></ul></div>
+  </div>
+</section>
+
+<!-- 10. CONDICIONES -->
+<section class="slide">
+  <header><span class="num">10</span><h2>Condiciones cromatográficas</h2></header>
+  <table class="tbl cond">
+    <tbody>
+      <tr><th>Columna</th><td class="ph">[COMPLETAR: fase, longitud × d.i. × película]</td></tr>
+      <tr><th>Gas portador y flujo</th><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Temperatura del inyector</th><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Modo / volumen de inyección</th><td class="ph">[COMPLETAR: split o splitless, relación, µL]</td></tr>
+      <tr><th>Programa del horno</th><td class="ph">[COMPLETAR: T inicial, rampa(s), T final]</td></tr>
+      <tr><th>Detector y temperatura</th><td class="ph">[COMPLETAR]</td></tr>
+      <tr><th>Tiempo total de corrida</th><td class="ph">[COMPLETAR]</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<!-- 11. PROCEDIMIENTO -->
+<section class="slide">
+  <header><span class="num">11</span><h2>Procedimiento</h2></header>
+  <ol class="steps">
+    <li><b>Preparación</b><span>Estándares y muestra <em class="ph">[COMPLETAR]</em></span></li>
+    <li><b>Acondicionamiento</b><span>Encendido, gases, estabilización del equipo</span></li>
+    <li><b>Blanco</b><span>Inyección del solvente para verificar el sistema</span></li>
+    <li><b>Estándares</b><span>Inyección <em class="ph">[COMPLETAR: n.º de réplicas]</em></span></li>
+    <li><b>Muestra</b><span>Inyección <em class="ph">[COMPLETAR]</em></span></li>
+    <li><b>Procesamiento</b><span>Integración de picos y cálculos</span></li>
+  </ol>
+</section>
+
+<!-- 12. CROMATOGRAMA -->
+<section class="slide">
+  <header><span class="num">12</span><h2>Resultados: cromatograma</h2></header>
+  <figure class="chromato">
+    <svg id="chromato" viewBox="0 0 1000 340" role="img" aria-label="Cromatograma ilustrativo"></svg>
+    <div class="watermark">ILUSTRATIVO · reemplazar por el cromatograma real</div>
+  </figure>
+  <p class="note center">Figura 1. Cromatograma de <span class="ph">[COMPLETAR: muestra/estándar]</span>. Identificación de picos: <span class="ph">[COMPLETAR]</span>.</p>
+</section>
+
+<!-- 13. TABLA RESULTADOS -->
+<section class="slide">
+  <header><span class="num">13</span><h2>Resultados: datos cromatográficos</h2></header>
+  <table class="tbl data">
+    <thead><tr><th>Pico</th><th>Compuesto</th><th>t<sub>R</sub> (min)</th><th>Área</th><th>N</th><th>R<sub>s</sub></th><th>T</th></tr></thead>
+    <tbody>
+      <tr><td>1</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>2</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+      <tr><td>3</td><td class="ph">[COMPLETAR]</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td><td class="ph">—</td></tr>
+    </tbody>
+  </table>
+  <p class="note center">Incluir, si aplica: curva de calibración, ecuación, R², concentración hallada y %RSD de las réplicas.</p>
+</section>
+
+<!-- 14. IDONEIDAD -->
+<section class="slide">
+  <header><span class="num">14</span><h2>Idoneidad del sistema</h2></header>
+  <p class="lead">Antes de analizar muestras se verifica que el sistema cromatográfico es adecuado. Criterios habituales (según la monografía o método aplicable, p. ej. USP &lt;621&gt;):</p>
+  <div class="three">
+    <div class="stat"><span>R<sub>s</sub></span><b>≥ 2,0</b><p>Resolución entre picos críticos</p></div>
+    <div class="stat"><span>T</span><b>≤ 2,0</b><p>Factor de asimetría</p></div>
+    <div class="stat"><span>%RSD</span><b>≤ 2,0 %</b><p>Repetibilidad de inyecciones del estándar</p></div>
+  </div>
+  <p class="callout">Valores obtenidos en la práctica: <span class="ph">[COMPLETAR]</span></p>
+</section>
+
+<!-- 15. DISCUSION -->
+<section class="slide">
+  <header><span class="num">15</span><h2>Discusión</h2></header>
+  <ul class="big">
+    <li>Orden de elución frente a la volatilidad y polaridad de los analitos: <span class="ph">[COMPLETAR]</span></li>
+    <li>Calidad de la separación (resolución, simetría, eficiencia): <span class="ph">[COMPLETAR]</span></li>
+    <li>Efecto de las condiciones (temperatura, flujo, fase estacionaria): <span class="ph">[COMPLETAR]</span></li>
+    <li>Fuentes de error y limitaciones observadas: <span class="ph">[COMPLETAR]</span></li>
+    <li>Comparación con valores de referencia / literatura: <span class="ph">[COMPLETAR]</span></li>
+  </ul>
+</section>
+
+<!-- 16. APLICACIONES -->
+<section class="slide">
+  <header><span class="num">16</span><h2>Aplicaciones en la industria farmacéutica</h2></header>
+  <div class="three">
+    <div class="card"><h3>Solventes residuales</h3><p>Control de disolventes orgánicos en fármacos y excipientes (USP &lt;467&gt;, ICH Q3C) por CG con headspace.</p></div>
+    <div class="card"><h3>Pureza y valoración</h3><p>Análisis de materias primas volátiles, aceites esenciales y productos de degradación.</p></div>
+    <div class="card"><h3>Toxicología y bioanálisis</h3><p>Detección de fármacos y metabolitos en fluidos biológicos, frecuentemente por CG-MS.</p></div>
+  </div>
+</section>
+
+<!-- 17. CONCLUSIONES -->
+<section class="slide">
+  <header><span class="num">17</span><h2>Conclusiones</h2></header>
+  <ul class="big concl">
+    <li class="ph">[COMPLETAR: conclusión 1 — ligada al objetivo general]</li>
+    <li class="ph">[COMPLETAR: conclusión 2 — calidad de la separación]</li>
+    <li class="ph">[COMPLETAR: conclusión 3 — identificación / cuantificación]</li>
+    <li>La cromatografía de gases es una técnica selectiva, sensible y de gran utilidad en el control de calidad farmacéutico.</li>
+  </ul>
+</section>
+
+<!-- 18. REFERENCIAS -->
+<section class="slide">
+  <header><span class="num">18</span><h2>Referencias</h2></header>
+  <ol class="refs">
+    <li>Skoog, D. A.; Holler, F. J.; Crouch, S. R. <i>Principios de análisis instrumental</i>. Cengage Learning.</li>
+    <li>Harris, D. C. <i>Quantitative Chemical Analysis</i>. W. H. Freeman.</li>
+    <li>United States Pharmacopeia (USP). Capítulo general &lt;621&gt; Chromatography.</li>
+    <li>United States Pharmacopeia (USP). Capítulo general &lt;467&gt; Residual Solvents.</li>
+    <li>ICH Q3C: Guideline for Residual Solvents.</li>
+    <li class="ph">[COMPLETAR: guía de laboratorio y otras fuentes empleadas]</li>
+  </ol>
+</section>
+
+<!-- 19. FIN -->
+<section class="slide cover end">
+  <div class="cover-art" aria-hidden="true"></div>
+  <h1>¡Gracias!</h1>
+  <p class="subtitle">¿Preguntas?</p>
+  <div class="cover-meta"><div><strong>Jeremy Nieto</strong><strong>Cesar Diaz</strong></div>
+  <div><span class="label">Análisis Instrumental Farmacéutico</span><strong>Módulo III · Cromatografía</strong></div></div>
+</section>
+
+</main>
+
+<nav class="hud" aria-label="Navegación">
+  <button id="prev" aria-label="Diapositiva anterior">‹</button>
+  <span id="counter">1 / 1</span>
+  <button id="next" aria-label="Diapositiva siguiente">›</button>
+  <button id="full" aria-label="Pantalla completa" title="Pantalla completa (F)">⛶</button>
+</nav>
+
+<script src="script.js"></script>
+</body>
+</html>
