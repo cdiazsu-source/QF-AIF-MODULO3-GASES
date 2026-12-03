@@ -46,7 +46,7 @@
     <li><b>Parámetros cromatográficos</b><span>Retención, eficiencia y resolución</span></li>
     <li><b>Materiales y método</b><span>Reactivos, sistema cromatográfico y metodología</span></li>
     <li><b>Resultados, cálculos y discusión</b><span>Idoneidad, identificación y cuantificación</span></li>
-    <li><b>Aplicaciones y conclusiones</b><span>Relevancia en la industria farmacéutica</span></li>
+    <li><b>Aplicaciones, conclusiones y anexos</b><span>Industria farmacéutica, referencias y datos de respaldo</span></li>
   </ol>
 </section>
 
@@ -57,8 +57,8 @@
     <div><dt>Objetivo</dt><dd>Identificar y cuantificar benceno como solvente residual en la muestra M21 por cromatografía de gases.</dd></div>
     <div><dt>Fundamentación</dt><dd>Separación por reparto entre gas portador y fase estacionaria; cuantificación con estándar interno (tolueno).</dd></div>
     <div><dt>Metodología</dt><dd>Curva de 4 niveles (65–970 ppm) en acetato de etilo, horno isotérmico a 50 °C, columna Rtx-5MS, FID, split 20.</dd></div>
-    <div><dt>Resultados</dt><dd>Idoneidad cumplida (R<sub>s</sub> 3,28; T 1,35; %RSD de Ra 0,29 %). Benceno identificado en M21 (t<sub>R</sub> 2,323 min). Curva: Ra = 5,87×10<sup>−4</sup>·C − 0,0450 (r = 0,981); ≈ 188 ppm en el vial (≈ 2 349 ppm en la muestra; real 1 380,3 ppm, error +70,2 %).</dd></div>
-    <div><dt>Conclusiones</dt><dd>Benceno identificado en M21 (error de t<sub>R</sub> 0,05 %) y sistema idóneo. La cuantificación sobrestimó el contenido (+70,2 %), con la linealidad de la curva (r = 0,981) y el cambio de lote del EI como causas probables. Se recomienda un único lote de EI y repetir la curva para lograr r ≥ 0,99.</dd></div>
+    <div><dt>Resultados</dt><dd>Idoneidad cumplida (R<sub>s</sub> 3,28; T 1,35; %RSD de Ra 0,29 %). Benceno identificado en M21 (t<sub>R</sub> 2,323 min). Curva: Ra = 5,87×10<sup>−4</sup>·C − 0,0450 (r = 0,981); M21: ≈ 2 349 ppm (real 1 380,3 ppm; error +70,2 %).</dd></div>
+    <div><dt>Conclusiones</dt><dd>Benceno identificado (error de t<sub>R</sub> 0,05 %) y sistema idóneo. La cuantificación sobrestimó el contenido (+70,2 %), probablemente por la linealidad (r = 0,981) y el cambio de lote del EI. Se recomienda un único lote de EI y repetir la curva.</dd></div>
   </dl>
 </section>
 
@@ -363,7 +363,7 @@
       <tr class="sample"><td>M21</td><td>problema</td><td>—</td><td>217</td><td>703</td><td>1000</td><td>2</td></tr>
     </tbody>
   </table>
-  <p class="note">Cada punto: V<sub>EE</sub> × 3158,5 ppm / 1000 µL. El EI queda en ≈ 450 ppm en todos los viales. En la muestra, el volumen de muestra es el restante (80 µL). El EI se preparó en dos lotes: la primera preparación (volumen menor a 1000 µL) no alcanzó y se repitió a mitad del ensayo para el nivel 4 y M21. *Verificar contra el formato original.</p>
+  <p class="note">Cada punto: V<sub>EE</sub> × 3158,5 ppm / 1000 µL. El EI queda en ≈ 450 ppm en todos los viales. En la muestra, el volumen de muestra es el restante (80 µL). El EI se preparó en dos lotes: la primera preparación (volumen menor a 1000 µL) no alcanzó y se repitió a mitad del ensayo para el nivel 4 y M21.</p>
 </section>
 
 <!-- 11. PROCEDIMIENTO -->
@@ -523,12 +523,14 @@
 <!-- 15. DISCUSION -->
 <section class="slide">
   <header><span class="num">15</span><h2>Discusión</h2></header>
-  <ul class="big">
+  <ul class="big dense">
     <li>El benceno (p. eb. 80 °C) eluye antes que el tolueno (111 °C), como se espera en una fase apolar donde domina la volatilidad.</li>
     <li>Separación adecuada: R<sub>s</sub> ≈ 3,3, T ≈ 1,35 y N ≈ 30 000 para el benceno; el sistema cumple los criterios de idoneidad.</li>
     <li>Efecto del split (grupo 2): al pasar de 5:1 a 50:1, N sube (benceno 9 618 → 15 200) y HETP baja (15,6 → 9,9), con picos más estrechos pero menos señal. La R<sub>s</sub> del tolueno cambia de pico de referencia, por lo que no es comparable.</li>
     <li>Linealidad limitada (r = 0,981) y área del EI menor en el nivel 4 y en M21 (≈ 329 000) que en los niveles 1–3 (≈ 380 000–400 000): coincide con el segundo lote de EI (nivel 4 y M21). Algunas medidas se hicieron en dos tomas con la pipeta de 20–200 µL, lo que añade incertidumbre.</li>
+    <li>Identificación: el t<sub>R</sub> de M21 difiere 0,05 % del estándar (Rtr 0,6473 frente a 0,6467). Posibles fuentes de error: variación del flujo y de la temperatura del horno entre corridas; un solo t<sub>R</sub> no descarta por sí mismo la coelución.</li>
     <li>Frente a la concentración real (1 380,3 ppm), el resultado (≈ 2 349 ppm) tiene un error de +70,2 %: sobreestimación probablemente por la linealidad, el cambio de lote del EI y el pipeteo en varias tomas.</li>
+  <li>Especificación: el benceno es solvente de Clase 1 (USP &lt;467&gt;, ICH Q3C), con límite de 2 ppm. M21 (1 380,3 ppm reales; ≈ 2 349 ppm hallados) lo supera ampliamente, por lo que no cumpliría.</li>
   </ul>
 </section>
 
