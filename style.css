@@ -294,3 +294,6 @@ ul.big li::before{background:var(--accent)}
 .annex-img figcaption{font-size:16px;color:var(--muted);margin-top:6px}
 .sheet1{margin:0 auto;padding:10px;width:fit-content;max-width:100%}
 .sheet1 img{max-height:430px;width:auto;max-width:100%;display:block;margin:0 auto}
+.grid4.g3{grid-template-columns:1fr 1fr;gap:10px 20px}
+.grid4.g3 img{height:auto;max-height:215px}
+.grid4.g3 figure:nth-child(3){grid-column:1/-1;width:50%;margin:0 auto}
